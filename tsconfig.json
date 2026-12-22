@@ -12,10 +12,9 @@
     "skipLibCheck": true,
     "outDir": "lib",
     "inlineSources": false,
-    "strictNullChecks": false,
-    "noUnusedLocals": false,
-    "noImplicitAny": false ,
-
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    "noImplicitAny": true,
     "typeRoots": [
       "./node_modules/@types",
       "./node_modules/@microsoft"
@@ -24,12 +23,11 @@
       "webpack-env"
     ],
     "lib": [
-      "es5",
-      "dom",
-      "es2015.collection",
-      "es2015.promise", 
-      "DOM"
-    ]
+      "es2018",
+      "dom"
+    ],
+    "strict": true,
+    "downlevelIteration": true
   },
   "include": [
     "src/**/*.ts",

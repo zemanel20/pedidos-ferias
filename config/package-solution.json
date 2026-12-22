@@ -9,17 +9,17 @@
     "isDomainIsolated": false,
     "developer": {
       "name": "José Fernandes",
-      "websiteUrl": "https://github.com/zemanel20/Pedidos",
+      "websiteUrl": "https://github.com/zemanel20/pedidos-ferias",
       "privacyUrl": "",
       "termsOfUseUrl": "",
       "mpnId": "Undefined-1.20.0"
     },
     "metadata": {
       "shortDescription": {
-        "default": "Gestão de pedidos de férias no SharePoint"
+        "default": "Pedidos de férias em SharePoint Online"
       },
       "longDescription": {
-        "default": "Web part que permite submeter pedidos de férias, listá-los com filtro por colaborador e aprovar, rejeitar ou apagar pedidos pendentes."
+        "default": "Permite submeter pedidos, filtrar por colaborador, decidir pedidos pendentes e apagar registos."
       },
       "screenshotPaths": [],
       "videoUrl": "",
