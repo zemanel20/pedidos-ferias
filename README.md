@@ -1,6 +1,6 @@
 # Leave requests in SharePoint Online
 
-[Português](README.pt-PT.md) · [Try the approval screen](https://josegouveiafernandes.com/en/case-studies/leave-requests/)
+[Português](README.pt-PT.md) · [Try the approval screen](https://josegouveiafernandes.com/en/services/spfx/#leave) · [Case study](https://josegouveiafernandes.com/en/case-studies/leave-requests/)
 
 I built this SPFx web part to submit and review leave requests on a SharePoint page. Each request is a list item. Selecting a pending request lets me approve or reject it without opening the list.
 

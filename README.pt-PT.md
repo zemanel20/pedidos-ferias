@@ -1,6 +1,6 @@
 # Pedidos de férias em SharePoint Online
 
-[English](README.md) · [Experimentar a aprovação](https://josegouveiafernandes.com/pt/casos/pedidos-ferias/)
+[English](README.md) · [Experimentar a aprovação](https://josegouveiafernandes.com/pt/servicos/spfx/#leave) · [Caso prático](https://josegouveiafernandes.com/pt/casos/pedidos-ferias/)
 
 Criei esta web part SPFx para submeter e analisar pedidos de férias numa página de SharePoint. Cada pedido corresponde a um item da lista. Quando seleciono um pedido pendente, posso aprová-lo ou rejeitá-lo na própria grelha.
 
